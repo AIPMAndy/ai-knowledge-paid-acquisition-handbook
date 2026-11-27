@@ -1,0 +1,77 @@
+# 知识付费行业 AI 获客保姆级攻略 🚀
+
+> 知识付费 AI 获客开源手册：咨询/课程/社群/企业培训，24 章、提示词、模板和 30 天计划；免费开源，作者 AI酋长Andy
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook
+- 在线地址：https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-19
+
+## 这是什么
+
+免费下载《知识付费行业 AI 获客攻略》pdf/ai-knowledge-paid-acquisition-handbook-guide.pdf · 直接下载 PDFhttps://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook/raw/refs/heads/main/pdf/ai-knowledge-paid-acquisition-handbook-guide.pdf
+97 页 · A5 手机阅读版 · 可点击目录 · 0.80 MB  
+整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
+
+## 主要页面
+
+- [先算清楚：获客不等于涨粉｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/01.html)
+- [选一个愿意付费的细分人群｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/02.html)
+- [用一页纸验证专业可信度｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/03.html)
+- [7个问题做付费需求访谈｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/04.html)
+- [先卖可交付的小产品｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/05.html)
+- [四种知识付费收入模型｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/06.html)
+- [定位不是懂AI，而是解决一个问题｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/07.html)
+- [把免费资料做成体验入口｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/08.html)
+- [100个选题里，先验证12个｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/09.html)
+- [AI做素材，不替你编事实｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/10.html)
+- [小红书：用问题加步骤赢得搜索｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/11.html)
+- [抖音：让观众在30秒内看到步骤｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/12.html)
+- [视频号与公众号：把长线信任做扎实｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/13.html)
+- [B站与知乎：长期内容资产｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/14.html)
+- [Threads/X：高价值短内容换信任｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/15.html)
+- [一页落地页：让客户知道怎么开始｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/16.html)
+- [设计自愿咨询入口｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/17.html)
+- [第一次诊断：不急着卖大单｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/18.html)
+- [算对账：获客成本和净贡献｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/19.html)
+- [AI答疑：标准化而不冒充真人｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/20.html)
+- [跟进与异议：让选择更容易｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/21.html)
+- [交付体系：让客户愿意推荐｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/22.html)
+- [小样本实验和归因｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/23.html)
+- [30天获客冲刺与90天扩量｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/24.html)
+- [知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)
+- [知识产品报价与保本单量计算器｜免费开源｜AI 酋长 Andy](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/quote-planner.html)
+
+## 内容目录
+
+- 精美 PDF 电子书
+- 联系作者 / 星觉科技（商业服务入口）
+- 在线使用
+- 适合谁
+- 一套可执行的获客公式
+- 7 天最小验证
+- 30 天验证的三个阶段
+- 基础经济账
+- 隐私保护
+- 商业服务 / 广告（可选）
+- 关于真实性与合规
+- 本地打开
+- License
+
+## 关键事实
+
+- 名称：知识付费行业 AI 获客保姆级攻略 🚀
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-19
+- 仓库：https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/llms.txt)

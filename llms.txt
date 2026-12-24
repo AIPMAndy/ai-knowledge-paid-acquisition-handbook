@@ -2,18 +2,25 @@
 
 > 知识付费 AI 获客开源手册：咨询/课程/社群/企业培训，24 章、提示词、模板和 30 天计划；免费开源，作者 AI酋长Andy
 
-- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
-- 开源仓库：https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook
-- 在线地址：https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/
+- 作者：AI酋长Andy（AIPMAndy），[官网](https://metaver.vip/)
+- 开源仓库：[GitHub](https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook)
+- [在线地址](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)
 - 许可：MIT
 - 语言：中文（zh-CN）
-- 最近更新：2026-11-19
+- 原摘要日期：2026-11-19
 
 ## 这是什么
 
-免费下载《知识付费行业 AI 获客攻略》pdf/ai-knowledge-paid-acquisition-handbook-guide.pdf · 直接下载 PDFhttps://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook/raw/refs/heads/main/pdf/ai-knowledge-paid-acquisition-handbook-guide.pdf
-97 页 · A5 手机阅读版 · 可点击目录 · 0.80 MB  
+[免费下载《知识付费行业 AI 获客攻略》PDF](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/ai-knowledge-paid-acquisition-handbook-guide.pdf)
+97 页 · A5 手机阅读版 · 可点击目录 · 0.80 MB
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
+
+## 按任务使用
+
+- [搜索章节](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#chapters)时输入“访谈”，从第 4 章开始。用[访谈提纲](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/interview_guide.md)询问最近一次具体经历，事先说明用途，公开记录前移除可识别信息。
+- 在[提示词库](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#prompts)选择任务，替换示例材料，逐条核对事实。不要输入未经授权的客户资料。
+- 用[7 天验证表](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/7-day-scorecard.csv)记录产出和证据。继续执行时，可在[30 天行动计划](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#days-section)打卡并导出进度 CSV。打卡保存在当前浏览器，也可下载[空白计划表](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/30-day-plan.csv)单独填写。
+- 在[获客漏斗与贡献计算器](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#tools)点击“模拟演示”，核对实收扣除退款、广告、其他成本和工时成本后的贡献。模拟结果不能作为实际收入证明。
 
 ## 主要页面
 
@@ -66,12 +73,12 @@
 - 类型：中文开源项目
 - 许可：MIT
 - 语言：中文
-- 最近更新：2026-11-19
-- 仓库：https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook
+- 原摘要日期：2026-11-19
+- 仓库：[GitHub](https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook)
 
 ## 相关链接
 
 - [作者官网](https://metaver.vip/)
-- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [GitHub 主页](https://github.com/AIPMAndy)
 - [开源总目录](https://aipmandy.github.io/)
 - [机器可读摘要](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/llms.txt)

@@ -2,27 +2,44 @@
 
 作者：AI 酋长 Andy；免费开源；包含明显广告声明。
 
-- 先算清楚：获客不等于涨粉: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/01.html
-- 选一个愿意付费的细分人群: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/02.html
-- 用一页纸验证专业可信度: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/03.html
-- 7个问题做付费需求访谈: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/04.html
-- 先卖可交付的小产品: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/05.html
-- 四种知识付费收入模型: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/06.html
-- 定位不是懂AI，而是解决一个问题: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/07.html
-- 把免费资料做成体验入口: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/08.html
-- 100个选题里，先验证12个: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/09.html
-- AI做素材，不替你编事实: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/10.html
-- 小红书：用问题加步骤赢得搜索: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/11.html
-- 抖音：让观众在30秒内看到步骤: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/12.html
-- 视频号与公众号：把长线信任做扎实: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/13.html
-- B站与知乎：长期内容资产: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/14.html
-- Threads/X：高价值短内容换信任: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/15.html
-- 一页落地页：让客户知道怎么开始: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/16.html
-- 设计自愿咨询入口: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/17.html
-- 第一次诊断：不急着卖大单: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/18.html
-- 算对账：获客成本和净贡献: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/19.html
-- AI答疑：标准化而不冒充真人: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/20.html
-- 跟进与异议：让选择更容易: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/21.html
-- 交付体系：让客户愿意推荐: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/22.html
-- 小样本实验和归因: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/23.html
-- 30天获客冲刺与90天扩量: https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/24.html
+[在线手册](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)面向咨询、课程、社群和企业培训，含 24 章和 18 份提示词。商业咨询为可选广告，阅读和下载无需购买。
+
+## 按任务使用
+
+- [搜索章节](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#chapters)时输入“访谈”，从第 4 章开始。用[访谈提纲](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/interview_guide.md)询问最近一次具体经历，事先说明用途，公开记录前移除可识别信息。
+- 在[提示词库](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#prompts)选择任务，替换示例材料，逐条核对事实。不要输入未经授权的客户资料。
+- 用[7 天验证表](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/7-day-scorecard.csv)记录产出和证据。继续执行时，可在[30 天行动计划](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#days-section)打卡并导出进度 CSV。打卡保存在当前浏览器，也可下载[空白计划表](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/30-day-plan.csv)单独填写。
+- 在[获客漏斗与贡献计算器](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#tools)点击“模拟演示”，核对实收扣除退款、广告、其他成本和工时成本后的贡献。模拟结果不能作为实际收入证明。
+- 用[知识产品报价与保本单量计算器](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/quote-planner.html)估算报价和保本单量。
+
+## 全部章节
+
+- [先算清楚：获客不等于涨粉](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/01.html)
+- [选一个愿意付费的细分人群](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/02.html)
+- [用一页纸验证专业可信度](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/03.html)
+- [7个问题做付费需求访谈](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/04.html)
+- [先卖可交付的小产品](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/05.html)
+- [四种知识付费收入模型](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/06.html)
+- [定位不是懂AI，而是解决一个问题](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/07.html)
+- [把免费资料做成体验入口](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/08.html)
+- [100个选题里，先验证12个](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/09.html)
+- [AI做素材，不替你编事实](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/10.html)
+- [小红书：用问题加步骤赢得搜索](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/11.html)
+- [抖音：让观众在30秒内看到步骤](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/12.html)
+- [视频号与公众号：把长线信任做扎实](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/13.html)
+- [B站与知乎：长期内容资产](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/14.html)
+- [Threads/X：高价值短内容换信任](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/15.html)
+- [一页落地页：让客户知道怎么开始](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/16.html)
+- [设计自愿咨询入口](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/17.html)
+- [第一次诊断：不急着卖大单](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/18.html)
+- [算对账：获客成本和净贡献](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/19.html)
+- [AI答疑：标准化而不冒充真人](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/20.html)
+- [跟进与异议：让选择更容易](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/21.html)
+- [交付体系：让客户愿意推荐](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/22.html)
+- [小样本实验和归因](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/23.html)
+- [30天获客冲刺与90天扩量](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/24.html)
+
+## 离线阅读与源码
+
+- [免费下载《知识付费行业 AI 获客攻略》PDF](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/ai-knowledge-paid-acquisition-handbook-guide.pdf)（97 页，整理于 2026-11-13）。平台规则与价格请按原始来源重新核实。
+- [GitHub 开源仓库](https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook)（MIT）

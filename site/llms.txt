@@ -4,6 +4,18 @@
 
 [在线手册](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)面向咨询、课程、社群和企业培训，含 24 章和 18 份提示词。商业咨询为可选广告，阅读和下载无需购买。
 
+## [练习与方法出处](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#worked-example)
+
+[智能体指南](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/agent-guide.md) · [JSON 输入、错误及预期输出](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/task-examples.json) · [打开练习](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#worksheet)
+
+教学模拟，链接说明方法，示例数字不代表实际经营结果。无需登录。输入只在本页处理。不要填写客户资料，也不要将输入放进链接。
+
+100 × 第二项 ÷ 第一项，最多两位小数。极小非零比率显示 <0.01%，极接近 100% 时显示 >99.99%。同一批次、相同范围，第一项大于 0，第二项不能超过第一项。未知数先核实，不能直接填零。
+
+仅统计收样名单内实际付款的独立人数，退款另列。
+
+- [40 人收到小样，3 人付款，转化率是多少？](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#exercise-1) 在约定的观察期内，3 位付款人 ÷ 40 位收样人 = 7.5%。以同一批人去重，重复购买只算一人。这个比例描述样本，无法单独证明小样促成了付款。
+
 ## 按任务使用
 
 - [搜索章节](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#chapters)时输入“访谈”，从第 4 章开始。用[访谈提纲](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/downloads/interview_guide.md)询问最近一次具体经历，事先说明用途，公开记录前移除可识别信息。

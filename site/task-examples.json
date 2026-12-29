@@ -1,0 +1,136 @@
+{
+  "product": "ai-knowledge-paid-acquisition-handbook",
+  "title": {
+    "zh": "小样到付费",
+    "en": "Sample to purchase"
+  },
+  "canonical": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "access": {
+    "login": false,
+    "submission": false,
+    "api": false,
+    "writes": false,
+    "scope": "Local worksheet only. No progress updates, messages or payments."
+  },
+  "privacy": {
+    "zh": "输入只在本页处理。不要填写客户资料，也不要将输入放进链接。",
+    "en": "Entries stay on this page. Omit customer data and keep inputs out of links."
+  },
+  "evidence": {
+    "zh": "教学模拟，链接说明方法，示例数字不代表实际经营结果。",
+    "en": "Simulations only. Sources document the method. Figures are not observed results."
+  },
+  "reading": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/llms.txt",
+  "guide": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/agent-guide.md",
+  "reference": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#worked-example",
+  "rule": {
+    "zh": "最多 9 位非负整数，不输入逗号。",
+    "en": "Use up to nine digits without decimal points or commas."
+  },
+  "method": {
+    "zh": "100 × 第二项 ÷ 第一项，最多两位小数。极小非零比率显示 <0.01%，极接近 100% 时显示 >99.99%。",
+    "en": "100 × second count / first count, at most two decimals. Nonzero near-zero and near-full rates display <0.01% and >99.99%."
+  },
+  "validation": {
+    "zh": "同一批次、相同范围，第一项大于 0，第二项不能超过第一项。未知数先核实，不能直接填零。",
+    "en": "Use the same cohort and scope. The first count must be positive. The second cannot exceed it. Verify missing counts first."
+  },
+  "conversion": {
+    "zh": "仅统计收样名单内实际付款的独立人数，退款另列。",
+    "en": "Count unique paying recipients. Reconcile refunds separately."
+  },
+  "actions": {
+    "form": "#wk-form",
+    "submit": "#wk-form button[type=\"submit\"]",
+    "example": "#wk-example",
+    "label": "#wk-label",
+    "result": "#wk-head",
+    "explanation": "#wk-basis",
+    "steps": "#wk-list",
+    "error": "#wk-error"
+  },
+  "onError": {
+    "zh": "核对标错的字段后重试。错误时仍可见的教学示例不能当作结果。",
+    "en": "Correct the indicated field and resubmit. Do not read a worked example as the result of a failed calculation."
+  },
+  "tasks": [
+    {
+      "id": "exercise-1",
+      "entry": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/?lang=zh&sample=consulting#worksheet",
+      "question": {
+        "zh": "40 人收到小样，3 人付款，转化率是多少？",
+        "en": "Three of 40 sample recipients paid. What is the conversion rate?"
+      },
+      "answer": {
+        "zh": "在约定的观察期内，3 位付款人 ÷ 40 位收样人 = 7.5%。以同一批人去重，重复购买只算一人。这个比例描述样本，无法单独证明小样促成了付款。",
+        "en": "Three unique buyers divided by 40 unique recipients in the same window gives 7.5%. Repeat purchases count once. This describes the sample and cannot establish causation."
+      },
+      "limits": {
+        "zh": "单独统计提出具体需求并允许跟进的人。付费须有实付记录，另列退款和净收入。领取、点击、复制微信号都不能证明成交。",
+        "en": "Count a qualified enquiry only when a person states a specific need and permits follow-up. Verify payment separately and log refunds. A download or contact click does not confirm a sale."
+      },
+      "fields": [
+        {
+          "name": "unique_recipients",
+          "selector": "#wk-field-0",
+          "label": {
+            "zh": "收到小样的人数",
+            "en": "People who received a sample"
+          },
+          "unit": "人",
+          "required": true,
+          "example": "40",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999999999
+        },
+        {
+          "name": "unique_buyers",
+          "selector": "#wk-field-1",
+          "label": {
+            "zh": "其中实际付费人数",
+            "en": "Of those, how many paid?"
+          },
+          "unit": "人",
+          "required": true,
+          "example": "3",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 999999999,
+          "maxField": "unique_recipients"
+        }
+      ],
+      "expected": {
+        "headlineIncludes": "7.5%"
+      },
+      "workedExample": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#exercise-1",
+      "source": [
+        {
+          "name": {
+            "zh": "第 23 章 · 实验归因",
+            "en": "23 · Attribution"
+          },
+          "url": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/23.html"
+        },
+        {
+          "name": {
+            "zh": "第 17 章 · 自愿咨询",
+            "en": "17 · Consent"
+          },
+          "url": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/17.html"
+        }
+      ],
+      "next": {
+        "title": {
+          "zh": "核对有效咨询和付款",
+          "en": "Review enquiries and payments"
+        },
+        "url": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/#tools"
+      }
+    }
+  ]
+}

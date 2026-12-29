@@ -10,7 +10,7 @@
   let english=(valid(shared)?shared:valid(saved)?saved:/^zh/i.test(device||navigator.language)?'zh':'en')==='en';
   const originalTitle=document.title;
   const labels=new Map(Object.entries({
-  "AI 酋长 Andy / 知识付费 AI 获客": "Andy / Selling expertise",
+  "AI酋长Andy / 知识付费 AI 获客": "Andy / Selling expertise",
   "原获客漏斗计算器": "Lead funnel",
   "97 页免费 PDF": "Free PDF · 97 pages",
   "不上传数据 · 无需注册": "No sign-in or upload",
@@ -41,7 +41,7 @@
   "这份工具对咨询、课程、社群、企业培训都可做起点；但多人交付、退款责任、税费及合规成本必须额外核算。含 0 固定成本与 0 预算时理论保本数可为 0，不代表不需要客户验证。": "For consulting, courses, communities and training. Check your real capacity before accepting additional orders.",
   "04 / 来源、作者与公开资料": "04 / Sources and author",
   "作者：": "Author",
-  "AI 酋长 Andy": "Andy",
+  "AI酋长Andy": "Andy",
   "；机构：": "at",
   "星觉科技": "Xingjue Technology",
   "。本页计算公式为透明教学模型，非外部政策结论。网页更新：": ". The formula is an educational model. The website is",
@@ -60,7 +60,7 @@
   "星觉科技企业官网": "Company website",
   "微信号：": "WeChat",
   "复制微信号": "Copy ID",
-  "© 2026 AI 酋长 Andy · 完全本地计算，不收集访客数据 · 教学模拟不构成真实客户业绩": "© 2026 Andy · Local calculations",
+  "© 2026 AI酋长Andy · 完全本地计算，不收集访客数据 · 教学模拟不构成真实客户业绩": "© 2026 Andy · Local calculations",
   "必填": "Required",
   "可选；不确定就留空": "Optional",
   "请先填写全部六个成本和价格字段；未知数字不能按 0 处理。": "Complete the six price and cost fields. Leave unknown values blank until you can check them.",

@@ -1,6 +1,6 @@
 # 知识付费行业 AI 获客保姆级攻略
 
-作者：AI 酋长 Andy；免费开源；包含明显广告声明。
+作者：AI酋长Andy；免费开源；包含明显广告声明。
 
 [在线手册](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)面向咨询、课程、社群和企业培训，含 24 章和 18 份提示词。商业咨询为可选广告，阅读和下载无需购买。
 

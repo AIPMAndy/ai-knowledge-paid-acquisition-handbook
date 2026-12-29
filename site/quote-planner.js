@@ -49,7 +49,7 @@
       ["需覆盖总额（元）", data.toCover], ["保本实付订单数", data.orders === null ? "无有限保本单量" : data.orders],
       ["保本所需有效咨询数（估算）", data.leads === null ? "不可计算" : data.leads],
       ["计算说明", "单客贡献=实收价格-变动成本-工时×小时成本；保本订单向上取整；不含税费、平台手续费等未填项目。"],
-      ["来源", "AI 酋长 Andy 开源知识付费获客手册；非客户业绩，非收入承诺。"]];
+      ["来源", "AI酋长Andy 开源知识付费获客手册；非客户业绩，非收入承诺。"]];
     return "\ufeff" + r.map(cols => cols.map(x => '"' + String(x).replace(/"/g, '""') + '"').join(",")).join("\r\n") + "\r\n";
   }
   function mount(doc) {

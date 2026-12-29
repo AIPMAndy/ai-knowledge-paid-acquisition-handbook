@@ -48,8 +48,8 @@
 - [交付体系：让客户愿意推荐｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/22.html)
 - [小样本实验和归因｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/23.html)
 - [30天获客冲刺与90天扩量｜知识付费AI获客保姆级攻略](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/chapters/24.html)
-- [知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)
-- [知识产品报价与保本单量计算器｜免费开源｜AI 酋长 Andy](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/quote-planner.html)
+- [知识付费行业 AI 获客保姆级攻略｜AI酋长Andy](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/)
+- [知识产品报价与保本单量计算器｜免费开源｜AI酋长Andy](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/quote-planner.html)
 
 ## 内容目录
 
